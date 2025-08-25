@@ -1,0 +1,12 @@
+# a = input("Enter number 1: ")
+# b = input("Enter number 2: ")
+
+# print("Number a is :",a)
+# print("Number b is :" ,b)  #To print the same text alt + shift + down arrow key
+# print("Sum is : " ,a + b) #This will concatenate the numbers or strings 
+
+a = int(input("Enter number 1: "))
+b = int (input("Enter number 2: "))
+print("Number a is :",a)
+print("Number b is :" ,b) 
+print("Sum is : " ,a + b)
